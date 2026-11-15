@@ -81,4 +81,27 @@ export const projects = [
     liveUrl: "https://gujratsolar.netlify.app/",
     githubUrl: "https://github.com/mohdadnan348/gujrat-solar-energy-production",
   },
+    {
+    id: 10,
+    title: "MIREX ERP – Multi-Tenant School ERP SaaS",
+    description: "A comprehensive multi-tenant School ERP SaaS platform designed to streamline school operations through 26 integrated modules. Features include school management, admissions, student and teacher management, attendance, timetable, homework, examinations, fees collection, finance, HR and payroll, parent and student portals, transport, library, inventory, communication, certificates, reports, settings, and SaaS subscription management. Includes role-based access control, school-wise data isolation, centralized Super Admin dashboard, and web and mobile application support.",
+    techTags: [
+      "Next.js",
+      "TypeScript",
+      "React Native",
+      "Expo",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT Authentication",
+      "REST APIs",
+      "Role-Based Access Control",
+      "Multi-Tenant SaaS",
+      "Tailwind CSS"
+    ],
+    imageUrl: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&h=300&fit=crop",
+    liveUrl: "#",
+    githubUrl: "#",
+  },
 ];
