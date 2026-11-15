@@ -1,4 +1,4 @@
-// src/data/projectsData.js
+
 export const projects = [
   {
     id: 1,
@@ -55,21 +55,30 @@ export const projects = [
     githubUrl: "https://github.com/brainiactrainingcentre/deepglam",
   },
   {
-  "id": 7,
-  "title": "Maa Furniture – Business Website for Local Carpentry Brand",
-  "description": "Full-stack business website for a local furniture and interior brand based in Kanpur. Includes lead generation, project gallery, WhatsApp/Call integration, Google Business Profile sync, and SEO-friendly structure. Built with Next.js and TypeScript for performance and scalability.",
-  "techTags": ["Next.js", "TypeScript", "EmailJS", "Vercel", "CSS", "React Icons"],
-  "imageUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZnVybml0dXJlfGVufDB8fDB8fHww",
-  "liveUrl": "https://maafurniture.in",
-  "githubUrl": "https://github.com/mohdadnan348/furniture",
-},
-{
-  id: 8,
-  title: "MirexTech – Premium Software Agency Website",
-  description: "A premium, futuristic software agency website built with React 19, TypeScript, Tailwind CSS, and Framer Motion. Features include AI-powered chat assistant, glassmorphism UI, dark/light mode, i18n (English/Hindi), fully responsive design, and integration with EmailJS for contact forms. Deployed on Netlify with custom domain.",
-  techTags: ["React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "Vite", "EmailJS", "Netlify", "i18next", "Lucide React", "React Router"],
-  imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4nwUKhyreo6nhT0yyIiYSK3GRYJNUDOyycfAelxWsg&s=10",
-  liveUrl: "https://mirextech.in",
-  githubUrl: "https://github.com/mohdadnan348/mirex.tech",
-}
+    id: 7,
+    title: "Maa Furniture – Business Website for Local Carpentry Brand",
+    description: "Full-stack business website for a local furniture and interior brand based in Kanpur. Includes lead generation, project gallery, WhatsApp/Call integration, Google Business Profile sync, and SEO-friendly structure. Built with Next.js and TypeScript for performance and scalability.",
+    techTags: ["Next.js", "TypeScript", "EmailJS", "Vercel", "CSS", "React Icons"],
+    imageUrl: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?fm=jpg&q=60&w=3000&auto=format&fit=crop",
+    liveUrl: "https://maafurniture.in",
+    githubUrl: "https://github.com/mohdadnan348/furniture",
+  },
+  {
+    id: 8,
+    title: "MirexTech – Premium Software Agency Website",
+    description: "A premium, futuristic software agency website built with React 19, TypeScript, Tailwind CSS, and Framer Motion. Features include AI-powered chat assistant, glassmorphism UI, dark/light mode, i18n (English/Hindi), fully responsive design, and integration with EmailJS for contact forms. Deployed on Netlify with custom domain.",
+    techTags: ["React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "Vite", "EmailJS", "Netlify", "i18next", "Lucide React", "React Router"],
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4nwUKhyreo6nhT0yyIiYSK3GRYJNUDOyycfAelxWsg&s=10",
+    liveUrl: "https://mirextech.in",
+    githubUrl: "https://github.com/mohdadnan348/mirex.tech",
+  },
+  {
+    id: 9,
+    title: "Gujarat Solar CRM – Solar Management System",
+    description: "Full-stack solar CRM platform built to manage solar business operations. Features include Admin and Employee panels, lead management, employee attendance tracking, attendance-based salary calculation, quotation generation, invoice generation, Bill of Materials (BOM), GST calculations, customer and system details management, and PDF quotation generation. Admin has exclusive permissions to create and manage quotations and invoices.",
+    techTags: ["React.js", "Node.js", "Express.js", "MongoDB", "JavaScript", "REST API", "Puppeteer", "PDF Generation", "Role-Based Access Control"],
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTND2h5EUaAfBfe0KQ9QWbzWJ62V-aAcP_0fjyC0sfLS3Bds-yQ7f5j6V8&s=10",
+    liveUrl: "https://gujratsolar.netlify.app/",
+    githubUrl: "https://github.com/mohdadnan348/gujrat-solar-energy-production",
+  },
 ];
