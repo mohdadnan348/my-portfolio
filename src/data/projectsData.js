@@ -104,4 +104,27 @@ export const projects = [
     liveUrl: "#",
     githubUrl: "#",
   },
+
+{
+  id: 11,
+  title: "MirexTech Solar CRM – Solar Business Management Platform",
+  description: "A full-stack Solar Business Management CRM designed to streamline and manage complete solar business operations from a single platform. Features include customer management, lead management, solar requirement tracking, employee management, attendance management, attendance-based salary calculation, solar system configuration, quotation generation, invoice generation, Bill of Materials (BOM), GST calculations, customer and system details management, and professional PDF quotation and invoice generation. Includes dedicated Admin and Employee dashboards, role-based access control, centralized business operations, and secure workspace access.",
+  techTags: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JavaScript",
+    "REST API",
+    "Puppeteer",
+    "PDF Generation",
+    "Role-Based Access Control",
+    "Solar CRM",
+    "Business Management System"
+  ],
+  imageUrl: "https://t3.ftcdn.net/jpg/03/47/04/54/360_F_347045462_ovS8uqRUvUEiohgoVDzRjdqb41IffG5K.jpg",
+  liveUrl: "https://solar.mirextech.in/",
+  githubUrl: "https://github.com/mohdadnan348/mirexsolar-multi-tenant-crm",
+},
+
 ];
