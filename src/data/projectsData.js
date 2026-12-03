@@ -120,11 +120,43 @@ export const projects = [
     "PDF Generation",
     "Role-Based Access Control",
     "Solar CRM",
-    "Business Management System"
+    "Business Management System" 
   ],
   imageUrl: "https://t3.ftcdn.net/jpg/03/47/04/54/360_F_347045462_ovS8uqRUvUEiohgoVDzRjdqb41IffG5K.jpg",
   liveUrl: "https://solar.mirextech.in/",
   githubUrl: "https://github.com/mohdadnan348/mirexsolar-multi-tenant-crm",
 },
+
+
+{
+  id: 12,
+  slug: "mirexerp",
+  title: "MirexERP – School Management System",
+  description: "Multi-role School ERP with role-based dashboards, backend APIs, database architecture, authentication and authorization, and comprehensive academic and administrative modules.",
+  techTags: [
+    "Next.js",
+    "React Native",
+    "TypeScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "RBAC"
+  ],
+  imageUrl: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&h=520&fit=crop",
+  liveUrl: "#",
+  githubUrl: "https://github.com/mohdadnan348/MirexERP",
+  duration: "Development completed",
+  client: "Independent project",
+  problem: "School administration requires connected academic and administrative workflows with access appropriate to different user roles.",
+  solution: "Developed a multi-role school ERP with role-based dashboards, backend APIs, database architecture, and authentication and authorization.",
+  result: "Development completed; testing and bug fixing remain pending.",
+  category: "Custom Software",
+  status: "Testing & bug fixing pending",
+  statusLabel: "QA pending",
+  screenshots: [
+    "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&h=675&fit=crop"
+  ]
+},
+
 
 ];
